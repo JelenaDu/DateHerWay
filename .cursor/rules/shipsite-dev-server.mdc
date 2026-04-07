@@ -1,0 +1,10 @@
+---
+description: ShipSite lokaler Dev-Server — kein Build, Hot Reload über shipsite dev
+alwaysApply: true
+---
+
+# ShipSite: Dev-Server und Build
+
+- Der Nutzer lässt **`npx shipsite dev`** dauerhaft im Terminal laufen; Änderungen an MDX, `shipsite.json` und passenden Assets werden per **Hot Reload** übernommen.
+- **`npm run build`**, **`shipsite build`** oder ähnliche Produktions-Builds **nicht** automatisch ausführen und **nicht** vorschlagen, nur um normale Content-/Config-Änderungen zu prüfen — es sei denn, der Nutzer verlangt das ausdrücklich (z. B. CI, Release, Debugging eines Build-Fehlers).
+- Den laufenden Dev-Server **nicht** neu starten oder beenden; keine parallele Dev-Instanz starten, die den gleichen Port blockiert.
